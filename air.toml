@@ -1,0 +1,11 @@
+#:schema https://json.schemastore.org/any.json
+
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  bin = "main"
+  cmd = "go build -o {{.output}} {{.input}}"
+  exclude = ["tmp/*", "client/*"]
+  include = ["*/*.go"] 
+  ignore = ["tmp/*"]
